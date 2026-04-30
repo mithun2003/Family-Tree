@@ -58,14 +58,14 @@ interface RenderModel {
 
 const NODE_WIDTH = 200;
 const NODE_HEIGHT = 176;
-const SPOUSE_GAP = 20; // Reduced from 64 - spouses should sit much closer
-const CHILD_GAP = 32; // Reduced from 72 - tighter sibling packing
-const ROOT_GAP = 60;  // Reduced from 140 - tighter root spacing
-const LEVEL_GAP = 280; // Reduced from 320 - more compact vertical
+const SPOUSE_GAP = 8;   // Reduced from 20 - spouses sit extremely close as one unit
+const CHILD_GAP = 16;   // Reduced from 32 - extremely tight sibling packing
+const ROOT_GAP = 24;    // Reduced from 60 - ancestor rows ultra-compressed
+const LEVEL_GAP = 240;  // Reduced from 280 - more compact vertical spacing
 const TOP_ANCHOR_OFFSET = 24;
 const BOTTOM_ANCHOR_OFFSET = 24;
-const CONNECTOR_DROP = 40; // Reduced from 46
-const CONNECTOR_BAR_GAP = 32; // Reduced from 40
+const CONNECTOR_DROP = 32; // Reduced from 40
+const CONNECTOR_BAR_GAP = 28; // Reduced from 32
 
 const PARENT_STROKE = '#6366f1';
 const SPOUSE_STROKE = '#6366f1';
